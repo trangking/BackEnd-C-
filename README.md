@@ -1,7 +1,5 @@
 # 📅 BookingApi (Full-Stack Challenge)
 
-* [ ] 
-
 ## 🚀 Key Implementation
 
 * **Overlap Prevention** : อัลกอริทึมตรวจสอบเวลาจองทับซ้อน ป้องกันการจองคิวในเวลาเดียวกัน
